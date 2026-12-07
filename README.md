@@ -1,8 +1,16 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff8a1f,100:ffcf86&height=150&section=header&text=Hey%20Everyone!&fontSize=70&fontColor=1d1206&fontAlignY=55" alt="Hey Everyone!"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f1014,55:3a1d06,100:ff8a1f&text=Mor%20Perez&fontColor=ffffff&fontSize=64&fontAlignY=36&desc=Building%20web%20products%20people%20actually%20use&descSize=18&descAlignY=58&descColor=ffcf86&animation=fadeIn" alt="Mor Perez"/>
 </p>
 
-<h2 align="center">My name is Mor Perez and I build web products 👋</h2>
+<p align="center">
+  <a href="https://pcli.co.il"><img src="https://readme-typing-svg.demolab.com?font=Rubik&weight=600&size=22&duration=2800&pause=900&color=FF8A1F&center=true&vCenter=true&width=620&lines=Hey+Everyone!+%F0%9F%91%8B;Founder+of+pcLi+%E2%80%94+PC+prices+%26+3D+builder;Building+liveLi+%E2%80%94+sites+for+small+businesses;Mobile-first.+Fast.+Tested+on+real+phones." alt="Typing intro"/></a>
+</p>
+
+<p align="center">
+  <a href="https://pcli.co.il"><img src="https://img.shields.io/badge/pcli.co.il-0f1014?style=for-the-badge&logo=googlechrome&logoColor=ff8a1f" alt="pcli.co.il"/></a>
+  <a href="https://liveli.co.il"><img src="https://img.shields.io/badge/liveli.co.il-0f1014?style=for-the-badge&logo=googlechrome&logoColor=ffcf86" alt="liveli.co.il"/></a>
+  <a href="https://www.linkedin.com/in/morrperez"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
 
 ### 🙋‍♂️ About Me :
 
